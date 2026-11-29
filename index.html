@@ -147,6 +147,23 @@
       50% { opacity: 0.5; box-shadow: 0 0 0 6px rgba(56,189,248,0); }
     }
 
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.75rem; }
+    .hero-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border: 1px solid var(--border); border-radius: 999px; background: rgba(255,255,255,0.03); color: var(--text-secondary); font-size: 12.5px; font-family: var(--mono); }
+
+    /* ── TRAYECTORIA ── */
+    .timeline { position: relative; padding-left: 1.75rem; }
+    .timeline::before { content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 2px; background: var(--border); }
+    .tl-item { position: relative; margin-bottom: 1.75rem; }
+    .tl-item:last-child { margin-bottom: 0; }
+    .tl-item::before { content: ""; position: absolute; left: calc(-1.75rem + 1px); top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+    .tl-item.current::before { background: var(--accent); box-shadow: 0 0 0 4px var(--accent-bg); }
+    .tl-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; align-items: baseline; }
+    .tl-role { font-size: 16px; font-weight: 600; color: var(--text-primary); }
+    .tl-date { font-family: var(--mono); font-size: 12px; color: var(--accent); white-space: nowrap; }
+    .tl-org { font-size: 14px; color: var(--text-muted); margin: 2px 0 0.5rem; }
+    .tl-desc { font-size: 14.5px; color: var(--text-secondary); line-height: 1.7; }
+    .tl-type { display: inline-block; font-family: var(--mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; margin-left: 6px; vertical-align: middle; }
+
     /* ── BUTTONS ── */
     .btn {
       display: inline-flex;
@@ -370,6 +387,7 @@
     <a class="nav-logo" href="#hero">JJ<span>.</span>Muñoz</a>
     <ul class="nav-links">
       <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#trayectoria">Trayectoria</a></li>
       <li><a href="#stack">Stack</a></li>
       <li><a href="#proyectos">Proyectos</a></li>
       <li><a href="#contacto">Contacto</a></li>
@@ -386,10 +404,17 @@
           <h1 class="hero-name">Juan Jesús<br>Muñoz Aguilera</h1>
           <p class="hero-title">Ingeniero de Línea de Vuelo en ALTEN para Airbus (A400M) · Máster en Mecánica de Fluidos Computacional.</p>
           <p class="hero-desc">
-            Combino experiencia práctica en producción aeronáutica, rigor normativo (EASA) y precisión
-            técnica en modelado numérico. Especializado en CFD de alto orden, aeroacústica computacional
-            y gestión de aeronavegabilidad.
+            Ingeniero Aeroespacial por la Universidad de Cádiz. Actualmente doy soporte técnico en la línea
+            de vuelo del A400M en Sevilla, analizando y resolviendo no conformidades en aeronave, mientras
+            curso un máster en CFD. Combino experiencia práctica en producción aeronáutica y aeronavegabilidad
+            (EASA CAMO) con simulación numérica de alta fidelidad, con la que obtuve un 9.5/10 en mi TFG.
           </p>
+
+          <div class="hero-meta">
+            <span class="hero-chip">📍 Sevilla, España</span>
+            <span class="hero-chip">✈️ ALTEN · Airbus A400M</span>
+            <span class="hero-chip">🎓 Máster CFD · URV</span>
+          </div>
 
           <div class="hero-cta">
             <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
@@ -400,11 +425,6 @@
             <a href="https://www.linkedin.com/in/juanjesusmunozaguilera/" target="_blank" rel="noopener">💼 LinkedIn</a>
             <a href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/juan+jes%C3%BAs-mu%C3%B1oz+aguilera/10d03723-620a-4572-a5c4-c643e2609b07?view=html" target="_blank" rel="noopener">📄 Europass</a>
             <a href="https://github.com/juanjesus-munoz" target="_blank" rel="noopener">🐙 GitHub</a>
-          </div>
-
-          <div class="scroll-hint">
-            <div class="scroll-dot"></div>
-            Basado en Sevilla
           </div>
         </div>
         <img class="hero-photo" src="Mi_foto.jpg" alt="Juan Jesús Muñoz Aguilera"
@@ -444,9 +464,49 @@
       </div>
     </section>
 
+    <!-- ── TRAYECTORIA ── -->
+    <section id="trayectoria" class="reveal">
+      <p class="section-label">02 — trayectoria</p>
+      <h2 class="section-title">Experiencia y formación</h2>
+      <div class="timeline">
+        <div class="tl-item current">
+          <div class="tl-head">
+            <span class="tl-role">Ingeniero de Línea de Vuelo <span class="tl-type">Experiencia</span></span>
+            <span class="tl-date">sept. 2026 — actualidad</span>
+          </div>
+          <p class="tl-org">ALTEN · Consultor para Airbus · Sevilla</p>
+          <p class="tl-desc">Equipo de ingeniería de línea de vuelo del A400M en la planta de San Pablo. Análisis de defectos y no conformidades detectados por calidad durante las pruebas en aeronave y propuesta de soluciones técnicas, en coordinación con calidad, producción e ingeniería.</p>
+        </div>
+        <div class="tl-item current">
+          <div class="tl-head">
+            <span class="tl-role">Máster en Mecánica de Fluidos Computacional <span class="tl-type">Formación</span></span>
+            <span class="tl-date">sept. 2026 — actualidad</span>
+          </div>
+          <p class="tl-org">Universitat Rovira i Virgili (URV) · en colaboración con UNIR · Online</p>
+          <p class="tl-desc">Métodos numéricos, turbulencia y simulación de flujos con OpenFOAM y ParaView.</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-head">
+            <span class="tl-role">Ingeniero de Aeronavegabilidad (Prácticas) <span class="tl-type">Experiencia</span></span>
+            <span class="tl-date">sept. 2025 — dic. 2025</span>
+          </div>
+          <p class="tl-org">Pegasus Aero Group · Palma del Río (Córdoba)</p>
+          <p class="tl-desc">Gestión de aeronavegabilidad continuada bajo EASA Parte CAMO: seguimiento de programas de mantenimiento, control de ADs y SBs, componentes con vida limitada y coordinación con organizaciones Part-145.</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-head">
+            <span class="tl-role">Grado en Ingeniería Aeroespacial <span class="tl-type">Formación</span></span>
+            <span class="tl-date">2021 — 2026</span>
+          </div>
+          <p class="tl-org">Escuela Superior de Ingeniería · Universidad de Cádiz</p>
+          <p class="tl-desc">Especialidad en Aeronaves. TFG en simulación aeroacústica mediante CFD de alto orden con PyFR, calificado con 9.5/10.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- ── STACK ── -->
     <section id="stack" class="reveal">
-      <p class="section-label">02 — tecnologías</p>
+      <p class="section-label">03 — tecnologías</p>
       <h2 class="section-title">Stack técnico</h2>
 
       <!-- CFD & SIMULACIÓN -->
@@ -616,7 +676,7 @@
 
     <!-- ── PROYECTOS ── -->
     <section id="proyectos" class="reveal">
-      <p class="section-label">03 — proyectos</p>
+      <p class="section-label">04 — proyectos</p>
       <h2 class="section-title">Proyectos destacados</h2>
 
       <a class="project-card" href="tfg.html">
@@ -648,7 +708,7 @@
 
     <!-- ── CONTACTO ── -->
     <section id="contacto" class="reveal">
-      <p class="section-label">04 — contacto</p>
+      <p class="section-label">05 — contacto</p>
       <h2 class="section-title">¿Hablamos?</h2>
       <div class="contact-box">
         <p>
