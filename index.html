@@ -163,6 +163,20 @@
     .tl-org { font-size: 14px; color: var(--text-muted); margin: 2px 0 0.5rem; }
     .tl-desc { font-size: 14.5px; color: var(--text-secondary); line-height: 1.7; }
     .tl-type { display: inline-block; font-family: var(--mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; margin-left: 6px; vertical-align: middle; }
+    .tl-list { list-style: none; margin: 0.35rem 0 0; padding: 0; }
+    .tl-list li { position: relative; padding-left: 1rem; font-size: 14.5px; color: var(--text-secondary); line-height: 1.65; margin-bottom: 0.35rem; }
+    .tl-list li::before { content: "▸"; position: absolute; left: 0; color: var(--accent); font-size: 11px; top: 3px; }
+    .tl-list strong { color: var(--text-primary); font-weight: 600; }
+
+    /* ── CERTIFICACIONES ── */
+    .cert-group { margin-bottom: 2rem; }
+    .cert-group:last-child { margin-bottom: 0; }
+    .cert-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.6rem; }
+    .cert-list a, .cert-list span.cert-item { display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; padding: 0.7rem 0.9rem; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255,255,255,0.02); color: var(--text-secondary); font-size: 14px; text-decoration: none; transition: border-color 0.2s ease, color 0.2s ease; }
+    .cert-list a:hover { border-color: var(--accent); color: var(--text-primary); }
+    .cert-date { font-family: var(--mono); font-size: 11.5px; color: var(--text-muted); white-space: nowrap; }
+    .cert-note { font-size: 13px; color: var(--text-muted); margin-top: 1.25rem; }
+    .cert-note a { color: var(--accent); }
 
     /* ── BUTTONS ── */
     .btn {
@@ -390,6 +404,7 @@
       <li><a href="#trayectoria">Trayectoria</a></li>
       <li><a href="#stack">Stack</a></li>
       <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#certificaciones">Certificaciones</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
   </nav>
@@ -475,7 +490,12 @@
             <span class="tl-date">sept. 2026 — actualidad</span>
           </div>
           <p class="tl-org">ALTEN · Consultor para Airbus · Sevilla</p>
-          <p class="tl-desc">Equipo de ingeniería de línea de vuelo del A400M en la planta de San Pablo. Análisis de defectos y no conformidades detectados por calidad durante las pruebas en aeronave y propuesta de soluciones técnicas, en coordinación con calidad, producción e ingeniería.</p>
+          <ul class="tl-list">
+            <li><strong>Soporte técnico en línea de vuelo:</strong> análisis de defectos y no conformidades detectados por calidad durante las pruebas en aeronave, identificando su causa y alcance técnico.</li>
+            <li><strong>Resolución de incidencias:</strong> estudio de la documentación técnica aplicable y propuesta de soluciones de ingeniería para el cierre de las no conformidades.</li>
+            <li><strong>Coordinación multidisciplinar:</strong> colaboración con los equipos de calidad, producción e ingeniería para asegurar la entrega de la aeronave en plazo.</li>
+            <li><strong>Gestión documental:</strong> trabajo diario con manuales, planos y documentación técnica en inglés, y registro de las soluciones adoptadas para su trazabilidad.</li>
+          </ul>
         </div>
         <div class="tl-item current">
           <div class="tl-head">
@@ -483,7 +503,10 @@
             <span class="tl-date">sept. 2026 — actualidad</span>
           </div>
           <p class="tl-org">Universitat Rovira i Virgili (URV) · en colaboración con UNIR · Online</p>
-          <p class="tl-desc">Métodos numéricos, turbulencia y simulación de flujos con OpenFOAM y ParaView.</p>
+          <ul class="tl-list">
+            <li><strong>Programa:</strong> máster de 60 ECTS impartido por la URV en colaboración con UNIR, en modalidad online.</li>
+            <li><strong>Contenidos:</strong> métodos numéricos, turbulencia y simulación de flujos con OpenFOAM y ParaView.</li>
+          </ul>
         </div>
         <div class="tl-item">
           <div class="tl-head">
@@ -491,7 +514,12 @@
             <span class="tl-date">sept. 2025 — dic. 2025</span>
           </div>
           <p class="tl-org">Pegasus Aero Group · Palma del Río (Córdoba)</p>
-          <p class="tl-desc">Gestión de aeronavegabilidad continuada bajo EASA Parte CAMO: seguimiento de programas de mantenimiento, control de ADs y SBs, componentes con vida limitada y coordinación con organizaciones Part-145.</p>
+          <ul class="tl-list">
+            <li><strong>Gestión EASA Parte CAMO:</strong> control de procesos críticos de aeronavegabilidad, garantizando el cumplimiento normativo y la integridad operativa de la flota.</li>
+            <li><strong>Ingeniería de mantenimiento:</strong> soporte técnico y operativo en el mantenimiento de flotas de helicópteros y aeronaves ligeras.</li>
+            <li><strong>Seguimiento técnico:</strong> análisis y control de Directivas de Aeronavegabilidad (ADs) y Boletines de Servicio (SBs), contribuyendo a optimizar los programas de mantenimiento.</li>
+            <li><strong>Gestión documental:</strong> revisión de registros técnicos, elaboración de informes de ingeniería y coordinación con organizaciones Part-145.</li>
+          </ul>
         </div>
         <div class="tl-item">
           <div class="tl-head">
@@ -499,7 +527,11 @@
             <span class="tl-date">2021 — 2026</span>
           </div>
           <p class="tl-org">Escuela Superior de Ingeniería · Universidad de Cádiz</p>
-          <p class="tl-desc">Especialidad en Aeronaves. TFG en simulación aeroacústica mediante CFD de alto orden con PyFR, calificado con 9.5/10.</p>
+          <ul class="tl-list">
+            <li><strong>Especialización:</strong> diseño aeronáutico, aerodinámica avanzada y métodos numéricos.</li>
+            <li><strong>Enfoque técnico:</strong> dinámica de fluidos computacional (CFD) de alto orden para la resolución de flujos complejos y optimización aerodinámica.</li>
+            <li><strong>TFG:</strong> simulación aeroacústica de instrumentos tipo flauta mediante CFD de alto orden con PyFR, calificado con 9.5/10 (<a href="tfg.html" style="color:var(--accent)">ver proyecto</a>).</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -706,9 +738,47 @@
       </div>
     </section>
 
+    <!-- ── CERTIFICACIONES ── -->
+    <section id="certificaciones" class="reveal">
+      <p class="section-label">05 — certificaciones</p>
+      <h2 class="section-title">Cursos y certificaciones</h2>
+      <div class="cert-group">
+        <div class="stack-section-title">MathWorks · MATLAB y Simulink</div>
+        <ul class="cert-list">
+          <li><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=24b423fa-021d-41b9-8aa9-fe696447c16a&amp;" target="_blank" rel="noopener"><span>Cómo y por qué escribir funciones</span><span class="cert-date">oct. 2026</span></a></li>
+          <li><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=8d79a5f2-1939-4ba6-a727-3b1249f13c29&amp;" target="_blank" rel="noopener"><span>Construcciones de programación</span><span class="cert-date">oct. 2026</span></a></li>
+          <li><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=f676d410-33ea-4b92-b5f1-ab0a2bcf9680&amp;" target="_blank" rel="noopener"><span>Cómo encontrar y extraer subconjuntos de datos</span><span class="cert-date">oct. 2026</span></a></li>
+          <li><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=b07e807f-1654-4531-80d8-d78279311aea&amp;" target="_blank" rel="noopener"><span>Tables</span><span class="cert-date">oct. 2026</span></a></li>
+          <li><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=b5c1681d-46f2-412a-9d2b-7cda7ed678cf&amp;" target="_blank" rel="noopener"><span>Calculations with Vectors and Matrices</span><span class="cert-date">oct. 2026</span></a></li>
+          <li><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=707cdb2a-91e2-4325-9668-02879d97a0dd&amp;" target="_blank" rel="noopener"><span>Make and Manipulate Matrices</span><span class="cert-date">oct. 2026</span></a></li>
+          <li><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=049c45d5-6dc4-4f64-9b83-a4da0517c531&amp;" target="_blank" rel="noopener"><span>Herramientas y scripts de solución de errores de MATLAB Desktop</span><span class="cert-date">oct. 2026</span></a></li>
+          <li><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=64022fd2-e8a8-4e91-8228-817bbedefde3&amp;" target="_blank" rel="noopener"><span>Exploración de datos con gráficas de MATLAB</span><span class="cert-date">oct. 2026</span></a></li>
+          <li><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=a434faee-b2a5-4cb9-bc3b-fe5966a07b75&amp;" target="_blank" rel="noopener"><span>Simulink Onramp</span><span class="cert-date">jul. 2025</span></a></li>
+          <li><span class="cert-item"><span>MATLAB Onramp</span><span class="cert-date">mar. 2023</span></span></li>
+        </ul>
+      </div>
+      <div class="cert-group">
+        <div class="stack-section-title">Anthropic · Claude</div>
+        <ul class="cert-list">
+          <li><a href="https://verify.skilljar.com/c/saio55g6qk4p" target="_blank" rel="noopener"><span>Introduction to Claude Cowork</span><span class="cert-date">jul. 2026</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/orgced5gcy6h" target="_blank" rel="noopener"><span>Claude Platform 101</span><span class="cert-date">jun. 2026</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/bhe2q92tkybi" target="_blank" rel="noopener"><span>Claude Code 101</span><span class="cert-date">jun. 2026</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/ibsec7ag66iy" target="_blank" rel="noopener"><span>Claude 101</span><span class="cert-date">jun. 2026</span></a></li>
+        </ul>
+      </div>
+      <div class="cert-group">
+        <div class="stack-section-title">Otros · Inteligencia artificial</div>
+        <ul class="cert-list">
+          <li><span class="cert-item"><span>Domina la IA con Gemini · Santander Open Academy | Google</span><span class="cert-date">may. 2026</span></span></li>
+          <li><span class="cert-item"><span>AI Specialist (Basic Certification) · Racks Academy</span><span class="cert-date">mar. 2026</span></span></li>
+        </ul>
+      </div>
+      <p class="cert-note">Los enlaces abren la verificación oficial de cada certificado. Todos los certificados en PDF están en mi <a href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/juan+jes%C3%BAs-mu%C3%B1oz+aguilera/bf387fc5-5ff8-400e-bb10-d5316baa3c0c?view=html" target="_blank" rel="noopener">perfil Europass</a>.</p>
+    </section>
+
     <!-- ── CONTACTO ── -->
     <section id="contacto" class="reveal">
-      <p class="section-label">05 — contacto</p>
+      <p class="section-label">06 — contacto</p>
       <h2 class="section-title">¿Hablamos?</h2>
       <div class="contact-box">
         <p>
